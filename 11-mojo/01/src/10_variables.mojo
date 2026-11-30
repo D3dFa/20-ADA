@@ -13,3 +13,4 @@ def main() raises:
     var i: Int = 42
     var f: Float64 = Float64(i)      # Int -> Float64
     var s: String = String(i)        # Int -> String
+    print(c, f, s)
